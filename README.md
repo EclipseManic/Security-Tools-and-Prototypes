@@ -1,11 +1,27 @@
-# Security Tools and Prototypes
+<div align="center">
+  <img src="https://img.shields.io/badge/tools-9-informational?style=for-the-badge" alt="9 tools"/>
+  <img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python 3.10+"/>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-4B5563?style=for-the-badge" alt="Cross-platform"/>
+  <br/>
+  <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/scope-defensive%20%2F%20local-blue?style=for-the-badge" alt="Defensive and local"/>
+</div>
 
-Defensive tools I built, each answering one question that came up during lab work
-or an investigation. They live in one repository because they share the same shape:
-one input, one answer, and an honest statement of what the answer cannot tell you.
+<br/>
 
-**The rule:** investigations, labs and the workbench get their own repositories.
-Everything else I build — the tools — is indexed here.
+<div align="center">
+  <h1>🧰 Security Tools &amp; Prototypes</h1>
+  <p><strong>Nine defensive tools, each answering one question that came up during lab work or an investigation.</strong><br/>
+  One input, one answer, and an honest statement of what the answer cannot tell you.</p>
+</div>
+
+<div align="center">
+  <img src="tools/service-sentinel/docs/screenshots/overview.png" alt="ServiceSentinel overview" width="860"/>
+  <br/>
+  <sub><b>ServiceSentinel</b> — Windows service and event-log triage. One of the nine tools in this repository.</sub>
+</div>
+
+> **The rule:** investigations, labs, and the workbench get their own repositories. Everything else I build — the tools — is indexed here.
 
 None of these is a product. There is no server to deploy, no tenant model, no
 telemetry and no claim of production readiness. Most are Python standard library
